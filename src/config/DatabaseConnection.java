@@ -40,19 +40,7 @@ public class DatabaseConnection {
 	}
 	
 	public static void main(String[] args) {
-		   int a = divide(10, 3);          
-	        double b = divide(10.0, 4);     
-	        char c = divide("Merhaba", 3);  
-	        divide(a, b, "Naciye"); 
-	    }
-	    static int divide(int x, int y) 
-	   {        return x / y;    }
-	    static double divide(double x, int y) 
-	    {        return x / y;    }
-	    static char divide(String text, int index) 
-	    {        return text.charAt(index);    }
-	    static void divide(int a, double b, String c)
-	    {        System.out.println(a+b+c);   }
+	}
 
 
 }

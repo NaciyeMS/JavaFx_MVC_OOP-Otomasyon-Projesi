@@ -12,6 +12,7 @@ import javafx.scene.control.Button;
 import javafx.scene.control.PasswordField;
 import javafx.scene.control.TextField;
 import model.Admin;
+import navigation.PageNavigator;
 
 public class LoginController {
 
@@ -34,17 +35,20 @@ public class LoginController {
     void button_giris_click(ActionEvent event) {
     String girilenMail=textfield_email.getText();
     String girilenSifre=textfielt_sifre.getText();
-    //crud
+    //c r u d
     AdminDao adminDao= new AdminDao();
    Admin gyAdmin= adminDao.login(girilenMail, girilenSifre);
    if(gyAdmin!=null)
    {
 	   JOptionPane.showMessageDialog(null, "giriş başarılı Hoşgeldin"+gyAdmin.getAdminAd());
+	  
+
+	   PageNavigator.navigate( "/application/AdminPanel.fxml",  666, 400     );
    }
    else {
 	   JOptionPane.showMessageDialog(null, "başarız");
 	   
-}
+   	}
     }
 
     @FXML
